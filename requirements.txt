@@ -1,0 +1,16 @@
+beautifulsoup4
+gensim
+matplotlib
+neo4j
+networkx
+nltk
+node2vec
+numpy
+pandas
+pymongo
+requests[socks]
+scikit-learn
+torch
+torch-geometric
+tqdm
+transformers
